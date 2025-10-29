@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Machina Sacra — The Geometry of God in Motion</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Canvas fills the viewport -->
+    <canvas id="sacra" aria-label="Machina Sacra generative canvas"></canvas>
+
+    <!-- Minimal HUD overlay -->
+    <div class="hud" role="toolbar" aria-label="Controls">
+      <div class="title">
+        <h1>Machina Sacra</h1>
+        <p class="tagline">The Geometry of God in Motion</p>
+      </div>
+      <div class="info">
+        <div id="palette-info">Sacred Palette</div>
+        <div id="mode-info">Cathedral Mode</div>
+        <div id="auto-info">Auto-Blessing: Off</div>
+      </div>
+      <div class="controls">
+        <button id="bless" title="Freeze current geometry and add a new layer">Bless the Pattern</button>
+        <button id="save" title="Save a screenshot of the holy pattern">Save Screenshot</button>
+        <button id="chant" title="Toggle faint ambient drone">Chant: Off</button>
+      </div>
+      <div class="shortcuts">
+        <div>Space: Bless • C: Palette • M: Mode • A: Auto • S: Save • T: Audio</div>
+      </div>
+      <div class="hint">Move the cursor to subtly alter hue and rotation.</div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
